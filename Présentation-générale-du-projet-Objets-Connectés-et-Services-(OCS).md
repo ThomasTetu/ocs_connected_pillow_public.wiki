@@ -10,3 +10,6 @@ Ce projet concerne la conception d'un oreiller/coussin connecté proposant diver
 | Thomas TÊTU            | thomas.tetu@etu.unice.fr       |
 
 # Menu
+* [Scénarios d'utilisation](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Sc%C3%A9narios-d'utilisation)
+* [Capteurs et actionneus](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Capteurs-et-Actionneurs)
+* [Utilisateurs potentiels](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Utilisateurs-potentiels)
