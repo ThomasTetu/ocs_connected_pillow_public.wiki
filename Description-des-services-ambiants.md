@@ -1,1 +1,2 @@
 * [Scénarios](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Sc%C3%A9narios-d'utilisation)
+* [Description détaillée des services numériques et autres dispositifs](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Autres dispositifs et services numériques)
