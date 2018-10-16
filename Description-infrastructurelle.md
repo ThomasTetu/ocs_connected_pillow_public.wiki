@@ -8,9 +8,11 @@
 | Humidité et température | Boitier externe | 1 | Pour l'analyse du sommeil, permet de connaître l'humidité et la température ambiante de la pièce. |  [Capteur de T° et d'humidité Grove 101020212](https://www.gotronic.fr/art-capteur-de-t-et-d-humidite-grove-101020212-25132.htm) - 12,50 € TTC |
 
 ## Actionneurs
-* **Haut-parleurs :** Pour jouer une berceuse, un son d’ambiance, une alarme de réveil. Ou écouter de la musique, avoir le son du téléviseur, ou encore recevoir un appel téléphonique.
-* **Vibreur :** Pour le réveil ou les ronflements.
-* **Lumières :** Pour la veilleuse, et le réveil.
+| Actionneur | Équipement | Quantité | Description | Matériel et coût |
+|:--------------:|:----------:|:--------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
+| Hauts-parleurs | Oreiller | 2 | Pour jouer une berceuse, un son d’ambiance, une alarme de réveil. Ou écouter de la musique, avoir le son du téléviseur, ou encore recevoir un appel téléphonique. | [Module HP Grove 107020001](https://www.gotronic.fr/art-module-hp-grove-107020001-20334.htm) - 7,30 € TTC |
+| Vibreur | Oreiller | 1 | Pour le réveil ou les ronflements. | [Module vibreur Grove 105020003](https://www.gotronic.fr/art-module-vibreur-grove-105020003-19026.htm) - 3,30 € TTC |
+| Lumières | Boitier | 1 | Pour la veilleuse et le réveil. | [Module 24 leds Grove 104030013](https://www.gotronic.fr/art-module-24-leds-grove-104030013-20634.htm) - 14,95 € TTC |
 
 ## Environnement de développement
 
