@@ -17,7 +17,7 @@
 ## Environnement de développement
 * **Plateforme :** [Node.JS](https://nodejs.org/fr/)
 * **Framework :** [ExpressJS](https://expressjs.com/fr/)
-* **Langage :** [TypeScript](https://www.typescriptlang.org/)
+* **Language :** [TypeScript](https://www.typescriptlang.org/)
 
 ## Librairies
 API
