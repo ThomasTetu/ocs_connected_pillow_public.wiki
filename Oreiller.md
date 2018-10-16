@@ -1,1 +1,1 @@
-* [Impression 3D de la boîte](https://www.thingiverse.com/thing:2805840)
+* [Lien Thingiverse de l'impression 3D de la boîte](https://www.thingiverse.com/thing:2805840)
