@@ -8,4 +8,4 @@ Anne est une femme de 35 ans, mère d'un enfant de 4 ans. Celui-ci a du mal à s
 Alexandre est un étudiant de 23 ans. Il aime écouter de la musique en s'endormant, mais ne veut pas mettre un casque ou des écouteurs, qui le gênent pour dormir. Il décide d'acheter l'oreiller connecté, car celui-ci lui permettra de programmer de la musique à émettre depuis son coussin, mais également de se réveiller en douceur.
 
 # Scénario 4
-Pascal est un homme de 38 ans qui a de nombreux troubles du sommeil. Il souhaiterait avoir une analyse de son sommeil, c'est pourquoi il achète l'oreiller connecté. Celui-ci lui permettra de se réveiller lorsque son sommeil est le moins profond.
+Pascal est un homme de 38 ans qui a de nombreux troubles du sommeil. Il souhaiterait avoir une analyse de son sommeil, c'est pourquoi il achète l'oreiller connecté. Celui-ci ainsi que des services externes d'analyse du sommeil lui permettront de se réveiller lorsque son sommeil est le moins profond.
