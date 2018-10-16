@@ -12,7 +12,7 @@
 |:--------------:|:----------:|:--------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | Hauts-parleurs | Oreiller | 2 | Pour jouer une berceuse, un son d’ambiance, une alarme de réveil. Ou écouter de la musique, avoir le son du téléviseur, ou encore recevoir un appel téléphonique. | [Module HP Grove 107020001](https://www.gotronic.fr/art-module-hp-grove-107020001-20334.htm) - 7,30 € TTC |
 | Vibreur | Oreiller | 1 | Pour le réveil ou les ronflements. | [Module vibreur Grove 105020003](https://www.gotronic.fr/art-module-vibreur-grove-105020003-19026.htm) - 3,30 € TTC |
-| Lumières | Boitier | 1 | Pour la veilleuse et le réveil. | [Module 24 leds Grove 104030013](https://www.gotronic.fr/art-module-24-leds-grove-104030013-20634.htm) - 14,95 € TTC |
+| Lumières | Boitier | 1 | Pour la veilleuse et le réveil. | [Ruban à leds Grove 104020005](https://www.gotronic.fr/art-ruban-a-leds-grove-104020005-21550.htm) - 14,95 € TTC |
 
 ## Environnement de développement
 * **Plateforme :** [Node.JS](https://nodejs.org/fr/)
