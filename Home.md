@@ -16,3 +16,4 @@ Ce projet concerne la conception d'un oreiller/coussin connecté proposant diver
 * [Scénarios d'utilisation](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Sc%C3%A9narios-d'utilisation)
 * [Description de l'objet](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-de-l'objet)
 * [Description infrastructurelle](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-infrastructurelle)
+* [Description logiciel embarqué](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-logiciel-embarqu%C3%A9)
