@@ -15,7 +15,7 @@
 | Lumières | Boitier | 1 | Pour la veilleuse et le réveil. | [Ruban à leds Grove 104020005](https://www.gotronic.fr/art-ruban-a-leds-grove-104020005-21550.htm) - 14,95 € TTC |
 
 ## Environnement de développement
-* **Plateforme :** [Node.JS](https://nodejs.org/fr/)
+* **Plateforme :** [Node.JS](https://nodejs.org/fr/), [Node-red](https://nodered.org/)
 * **Framework :** [ExpressJS](https://expressjs.com/fr/)
 * **Language :** [TypeScript](https://www.typescriptlang.org/)
 
