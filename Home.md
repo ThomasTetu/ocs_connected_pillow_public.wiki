@@ -1,5 +1,5 @@
 # Oreiller connecté
-# Oreiller moniteur du sommeil, réveil et berceuse
+## Oreiller moniteur du sommeil, réveil et berceuse
 Avec l'oreiller connecté, surveillez votre sommeil, évitez les ronflements et fini les pannes d'oreiller ! Mais ce n'est pas tout, bénéficiez également d'une berceuse-veilleuse, et d'une enceinte personnelle pour votre télévision connectée ou écouter de la musique, le tout habilement déguisé dans un oreiller confortable.
 
 ## Membres du projet
