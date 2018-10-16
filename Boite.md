@@ -1,1 +1,1 @@
-* [Lien Thingiverse de l'impression 3D de la boite] (https://www.thingiverse.com/thing:2805840)
+[Boite 2D sur Thingiverse] (https://www.thingiverse.com/thing:2805840 "Boitier")
