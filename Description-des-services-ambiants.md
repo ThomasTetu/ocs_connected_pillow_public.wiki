@@ -1,1 +1,1 @@
-*[Scénarios](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Sc%C3%A9narios-d'utilisation)
+* [Scénarios](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Sc%C3%A9narios-d'utilisation)
