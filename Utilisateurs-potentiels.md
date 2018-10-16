@@ -8,4 +8,4 @@ Notre produit est destiné à plusieurs types d'utilisateurs.
 
 * Une personne souhaitant limiter ses ronflements. L'oreiller connecté est capable de détecter les ronflements et de produire des vibrations légères, qui gêneront sans le réveiller le ronfleur pour le faire changer de position et limiter son impact auditif.
 
-* Un enfant de 4 à 10 ans qui souhaiterais un appareil pour lui jouer une berceuse, et éventuellement servir de veilleuse pour ne pas dormir dans le noir, et éclairer le chemin pour aller aux toilettes la nuit.
+* Un enfant de 3 à 10 ans qui souhaiterais un appareil pour lui jouer une berceuse, et éventuellement servir de veilleuse pour ne pas dormir dans le noir, et éclairer le chemin pour aller aux toilettes la nuit.
