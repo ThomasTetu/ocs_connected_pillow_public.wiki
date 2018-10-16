@@ -15,7 +15,9 @@
 | Lumières | Boitier | 1 | Pour la veilleuse et le réveil. | [Module 24 leds Grove 104030013](https://www.gotronic.fr/art-module-24-leds-grove-104030013-20634.htm) - 14,95 € TTC |
 
 ## Environnement de développement
-Node Js 
+* **Plateforme :** [Node.JS](https://nodejs.org/fr/)
+* **Framework :** [ExpressJS](https://expressjs.com/fr/)
+* **Langage :** [TypeScript](https://www.typescriptlang.org/)
 
 ## Librairies
 
