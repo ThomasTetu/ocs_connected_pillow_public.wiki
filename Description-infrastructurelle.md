@@ -25,4 +25,6 @@ https://any-api.com/?tag=iot
 
 ## Connectivité matérielle (matériel)
 
+Connexion wifi pour l'accès aux services, connexion Bluetooth pour l'accès aux haut-parleur.
+
 ## Connectivité logicielle (middleware)
