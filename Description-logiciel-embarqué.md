@@ -5,7 +5,7 @@ L'oreiller va servir de collecteur de données pour établir l'analyse du sommei
 ### Partie Web App
 
 La partie web app sert à l'utilisateur d'avoir la visualisation des statistiques liées à son sommeil. Elle va aussi permettre le contrôle distant de l'oreiller.
-* Paramétrage du réveil.
+* Paramétrage du réveil (ponctuel ou récurrent avec un accès au calendrier).
 * Activation ou désactivation du mode anti-ronfleur.
 * Activation ou désactivation du mode veilleuse.
 * Paramétrage de la berceuse.
