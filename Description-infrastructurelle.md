@@ -24,9 +24,7 @@ API
 https://any-api.com/?tag=iot
 
 **Gestion des leds :** [Uptrends API](https://blog.uptrends.com/technology/lighting-up-leds-on-raspberry-pi-using-uptrends-api/)
-
 **Vibrations :** [Vibration API](https://davidwalsh.name/vibration-api)
-
 **Accéléromètre :** [Accelerometer API](https://dev.fitbit.com/build/reference/device-api/accelerometer/)
 
 ## Connectivité matérielle (matériel)
