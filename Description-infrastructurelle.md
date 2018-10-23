@@ -26,7 +26,7 @@ https://any-api.com/?tag=iot
 * **Gestion des leds :** [Uptrends API](https://blog.uptrends.com/technology/lighting-up-leds-on-raspberry-pi-using-uptrends-api/)
 * **Vibrations :** [Vibration API](https://davidwalsh.name/vibration-api)
 * **Accéléromètre :** [Accelerometer API](https://dev.fitbit.com/build/reference/device-api/accelerometer/)
-* **Hauts-parleurs** [Speakers API](https://webaudio.github.io/web-audio-api/)
+* **Analyse de son** [Audio API](https://webaudio.github.io/web-audio-api/)
 ## Connectivité matérielle (matériel)
 
 Connexion wifi pour l'accès aux services, connexion Bluetooth pour l'accès aux haut-parleur.
