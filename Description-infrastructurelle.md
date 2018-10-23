@@ -27,7 +27,7 @@ https://any-api.com/?tag=iot
 * **Vibrations :** [Vibration API](https://davidwalsh.name/vibration-api)
 * **Accéléromètre :** [Accelerometer API](https://dev.fitbit.com/build/reference/device-api/accelerometer/)
 * **Hauts-parleurs** [Speakers API](https://webaudio.github.io/web-audio-api/)
-* **Analyse de son** [Audio Analyser](https://webaudio.github.io/web-audio-api/#analysernode)
+* **Analyse de son** [Audio Analyser API](https://webaudio.github.io/web-audio-api/#analysernode)
 ## Connectivité matérielle (matériel)
 
 Connexion wifi pour l'accès aux services, connexion Bluetooth pour l'accès aux haut-parleur.
