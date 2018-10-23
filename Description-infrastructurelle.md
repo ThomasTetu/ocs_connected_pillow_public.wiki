@@ -23,6 +23,8 @@
 API
 https://any-api.com/?tag=iot
 
+**Gestion des leds :** [Uptrends API](https://blog.uptrends.com/technology/lighting-up-leds-on-raspberry-pi-using-uptrends-api/)
+
 ## Connectivité matérielle (matériel)
 
 Connexion wifi pour l'accès aux services, connexion Bluetooth pour l'accès aux haut-parleur.
