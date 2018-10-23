@@ -1,3 +1,4 @@
 # Services utilisés
 
 * [SleepCloud API](https://sleep.urbandroid.org/documentation/developer-api/sleepcloud-storage-api/) : un service d'analyse du sommeil (comprends un [détecteur de ronflements](https://sleep.urbandroid.org/documentation/extended-features/snoring-detection-and-noise-recording/)).
+* Service d'agenda (tel que Google Calendar) : un service d'enregistrement de rendez-vous qui permet au coussin de vous réveiller suffisamment avant pour vous permettre de vous préparer.
