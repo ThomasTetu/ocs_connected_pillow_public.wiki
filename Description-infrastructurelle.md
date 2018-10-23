@@ -2,7 +2,7 @@
 
 ## Capteurs
 | Capteur | Quantité | Description | Matériel et coût | Connexion |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | Accéléromètre | 1 | Permet de détecter les mouvements de la personne pendant qu'elle dort pour analyser les phases de sommeil |  [Accéléromètre 3 axes Grove 101020054](https://www.gotronic.fr/art-accelerometre-3-axes-grove-101020054-18957.htm) - 10,40 € TTC | I2C |
 | Détecteur de niveau sonore | 1 | Permet de détecter l'intensité sonore à proximité de l'oreiller. Utilisé pour contrôler le niveau de ronflements autorisé. |  [Capteur sonore Grove 101020063](https://www.gotronic.fr/art-capteur-sonore-grove-101020063-20631.htm) - 6,20 € TTC | Analogique |
 | Humidité et température | 1 | Pour l'analyse du sommeil, permet de connaître l'humidité et la température ambiante de la pièce. |  [Capteur de T° et d'humidité Grove 101020212](https://www.gotronic.fr/art-capteur-d-humidite-et-de-t-grove-101020011-18963.htm) - 5,90 € TTC | I2C |
@@ -10,7 +10,7 @@
 
 ## Actionneurs
 | Actionneur | Quantité | Description | Matériel et coût | Connexion |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | Hauts-parleurs | 1 | Pour jouer une berceuse, un son d’ambiance, une alarme de réveil. Ou écouter de la musique, avoir le son du téléviseur, ou encore recevoir un appel téléphonique. | [Mini External USB Stereo Speaker](https://www.adafruit.com/product/3369) - 14,10€ TTC | USB Low Energy |
 | Vibreur | 1 | Pour le réveil ou les ronflements. | [Module vibreur Grove 105020003](https://www.gotronic.fr/art-module-vibreur-grove-105020003-19026.htm) - 3,30 € TTC | Digital |
 | Lumières | 1 | Pour la veilleuse et le réveil. | [Ruban à leds Grove 104020005](https://www.gotronic.fr/art-ruban-a-leds-grove-104020005-21550.htm) - 14,95 € TTC | Digital |
