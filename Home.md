@@ -45,3 +45,15 @@ var temperature = (tmp / 32 ) - 50 ;
 
 
 return {payload: temperature};
+
+
+// var b1 = msg.payload[0];
+var b1 = msg.payload[1];
+var b2 = msg.payload[2];
+
+var tmp = (b1 * 256) + b2;
+//var tmp2 = (tmp / 4);
+var deg = (tmp / 256 ) - 24 ;
+
+
+return {payload: deg};
