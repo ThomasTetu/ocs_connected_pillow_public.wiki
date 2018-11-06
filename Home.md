@@ -35,3 +35,13 @@ if (b6 > 128)
     z = 65535 - z;
 
 return {payload: [Math.round(x * 0.004), Math.round(y * 0.004), Math.round(z * 0.004)]};
+// var b1 = msg.payload[0];
+var b1 = msg.payload[1];
+var b2 = msg.payload[2];
+
+var tmp = (b1 * 256) + b2;
+var tmp2 = (tmp / 4);
+var temperature = (tmp / 32 ) - 50 ;
+
+
+return {payload: temperature};
