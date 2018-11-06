@@ -16,3 +16,22 @@ Avec l'oreiller connecté, surveillez votre sommeil, évitez les ronflements et 
 * [Description de l'objet](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-de-l'objet)
 * [Description infrastructurelle](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-infrastructurelle)
 * [Description logiciel embarqué](https://github.com/ltb-bossuyt/ocs-coussin-connecte/wiki/Description-logiciel-embarqu%C3%A9)
+// var b1 = msg.payload[0];
+var b1 = msg.payload[0];
+var b2 = msg.payload[1];
+var b3 = msg.payload[2];
+var b4 = msg.payload[3];
+var b5 = msg.payload[4];
+var b6 = msg.payload[5];
+
+var x = (b2 * 256) + b1;
+if (b2 > 128)
+    x = 65535 - x;
+var y = (b4 * 256) + b3;
+if (b4 > 128)
+    y = 65535 - y;
+var z = (b6 * 256) + b5;
+if (b6 > 128)
+    z = 65535 - z;
+
+return {payload: [Math.round(x * 0.004), Math.round(y * 0.004), Math.round(z * 0.004)]};
