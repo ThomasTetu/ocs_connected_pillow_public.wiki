@@ -15,9 +15,9 @@
 | Vibreur | 1 | Pour le réveil ou les ronflements. | [Module vibreur Grove 105020003](https://www.gotronic.fr/art-module-vibreur-grove-105020003-19026.htm) - 3,30 € TTC | Digital |
 
 ## Schéma infrastructurel
-# Schéma 1
+### Schéma 1
 ![Schéma 1](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/src/48373657_330813267516520_6776116610944991232_n.jpg)
-# Schéma 2
+### Schéma 2
 ![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/src/Schema2.jpg)
 
 ## Environnement de développement
