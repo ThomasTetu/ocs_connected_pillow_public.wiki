@@ -14,6 +14,9 @@
 | Hauts-parleurs | 1 | Pour jouer une berceuse, un son d’ambiance, une alarme de réveil. Ou écouter de la musique, avoir le son du téléviseur, ou encore recevoir un appel téléphonique. | [Mini External USB Stereo Speaker](https://www.adafruit.com/product/3369) - 14,10€ TTC | USB Low Energy |
 | Vibreur | 1 | Pour le réveil ou les ronflements. | [Module vibreur Grove 105020003](https://www.gotronic.fr/art-module-vibreur-grove-105020003-19026.htm) - 3,30 € TTC | Digital |
 
+## Schéma infrastructurel
+
+
 ## Environnement de développement
 * **Plateforme :** [Node.JS](https://nodejs.org/fr/), [Node-red](https://nodered.org/)
 * **Framework :** [ExpressJS](https://expressjs.com/fr/)
