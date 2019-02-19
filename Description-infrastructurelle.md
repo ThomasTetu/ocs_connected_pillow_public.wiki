@@ -16,9 +16,9 @@
 
 ## Schéma infrastructurel
 ### Schéma 1
-![Schéma 1](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Schematics_1.jpg)
+![Schéma 1](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage2_Sch%C3%A9ma.jpg)
 ### Schéma 2
-![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Schematics_2.jpg)
+![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage3_Sch%C3%A9ma.jpg)
 
 ## Environnement de développement
 * **Plateforme :** [Node-red](https://nodered.org/)
