@@ -21,19 +21,11 @@
 ![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/src/Schema2.jpg)
 
 ## Environnement de développement
-* **Plateforme :** [Node.JS](https://nodejs.org/fr/), [Node-red](https://nodered.org/)
-* **Framework :** [ExpressJS](https://expressjs.com/fr/)
-* **Language :** [TypeScript](https://www.typescriptlang.org/)
+* **Plateforme :** [Node-red](https://nodered.org/)
+* **Interface :** HTML/CSS/JS
 
 ## Librairies
-API
-https://any-api.com/?tag=iot
 
-* **Gestion des leds :** [Uptrends API](https://blog.uptrends.com/technology/lighting-up-leds-on-raspberry-pi-using-uptrends-api/)
-* **Vibrations :** [Vibration API](https://davidwalsh.name/vibration-api)
-* **Accéléromètre :** [Accelerometer API](https://dev.fitbit.com/build/reference/device-api/accelerometer/)
-* **Hauts-parleurs** [Speakers API (pas sûre de cette API)](https://webaudio.github.io/web-audio-api/)
-* **Analyse de son** [Audio Analyser API](https://webaudio.github.io/web-audio-api/#analysernode)
 ## Connectivité matérielle (matériel)
 
 Connexion wifi pour l'accès aux services, connexion Bluetooth pour l'accès aux haut-parleur.
