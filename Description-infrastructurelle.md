@@ -20,7 +20,7 @@
 ### Schéma 2
 ![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage3_Sch%C3%A9ma.jpg)
 ### Prototype Finale
-![Proto Final](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage4_Overview.png)
+![Proto Final](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage4_Overview.PNG)
 
 ## Environnement de développement
 * **Plateforme :** [Node-red](https://nodered.org/)
