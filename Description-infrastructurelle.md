@@ -16,11 +16,11 @@
 
 ## Schéma infrastructurel
 ### Schéma 1
-![Schéma 1](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage2_Sch%C3%A9ma.jpg)
+![Schéma 1](https://github.com/ThomasTetu/ocs_connected_pillow_public/blob/master/Documentation/Assemblage2_Sch%C3%A9ma.jpg)
 ### Schéma 2
-![Schéma 2](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage3_Sch%C3%A9ma.jpg)
+![Schéma 2](https://github.com/ThomasTetu/ocs_connected_pillow_public/blob/master/Documentation/Assemblage3_Sch%C3%A9ma.jpg)
 ### Prototype Finale
-![Proto Final](https://github.com/ltb-bossuyt/ocs-coussin-connecte/blob/master/Documentation/Assemblage4_Overview.PNG)
+![Proto Final](https://github.com/ThomasTetu/ocs_connected_pillow_public/blob/master/Documentation/Assemblage4_Overview.PNG)
 
 ## Environnement de développement
 * **Plateforme :** [Node-red](https://nodered.org/)
